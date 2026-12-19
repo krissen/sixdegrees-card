@@ -4,12 +4,20 @@ Lovelace card, like a gauge but only in six degrees. As seen in [pollenprognos-c
 
 <img width="356" alt="notitle_value_name" src="https://user-images.githubusercontent.com/2943684/235319743-46b39731-06b7-4f53-8879-b7f1d10e5a6f.png">
 
-## Install with HACS
+## Installation
 
-Add <https://github.com/krissen/sixdegrees-card/> as a custom integration.
-See more info: <https://hacs.xyz/docs/faq/custom_repositories>
+### Marketplace (recommended, Home Assistant 2026.11+)
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)  
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=krissen&repository=sixdegrees-card&category=plugin)
+
+1. Select the button above, or find **sixdegrees-card** under **Settings** → **Marketplace**.
+2. Select **Install**, and confirm.
+3. Reload your browser.
+
+### HACS (Home Assistant 2026.10 and older)
+
+1. Search for and install **sixdegrees-card** in HACS.
+2. Reload your browser.
 
 ## Options
 
